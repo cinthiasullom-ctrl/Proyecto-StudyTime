@@ -1,0 +1,97 @@
+/* Modo Oscuro Global para StudyTime */
+
+html[data-theme="dark"] {
+  /* Fondos y superficies */
+  --page: #0F0C1B;
+  --card-bg: #1C182D;
+  --white: #1C182D;
+  
+  /* Textos */
+  --ink: #F0ECFC;
+  --navy: #F0ECFC;
+  --ink-soft: #ABA4C9;
+  --muted: #ABA4C9;
+  --text-muted: #ABA4C9;
+  --ink-faint: #6C6687;
+  
+  /* Bordes y líneas */
+  --border: #2D2645;
+  --line: #2D2645;
+  
+  /* Tintes para fondos (burbujas, botones secundarios) */
+  --purple-tint: #2A224A;
+  --purple-pale: #2A224A;
+  --purple-50: #1A152E;
+  --purple-100: #2A224A;
+  --red-tint: #3B1C22;
+
+  color-scheme: dark;
+}
+
+/* Modificaciones directas al DOM */
+html[data-theme="dark"] body,
+html[data-theme="dark"] .st-shell,
+html[data-theme="dark"] .app-shell,
+html[data-theme="dark"] .cfg-shell,
+html[data-theme="dark"] .lg-shell {
+  background-color: var(--page) !important;
+  color: var(--ink) !important;
+}
+
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .master-card,
+html[data-theme="dark"] .modal-card,
+html[data-theme="dark"] .event-card,
+html[data-theme="dark"] .materia-item,
+html[data-theme="dark"] .task-row,
+html[data-theme="dark"] .auth-box,
+html[data-theme="dark"] .dropdown-menu {
+  background: var(--card-bg) !important;
+  border-color: var(--border) !important;
+  color: var(--ink) !important;
+  box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.4) !important;
+}
+
+html[data-theme="dark"] .bottom-nav {
+  background: rgba(28, 24, 45, 0.92) !important;
+  border-color: var(--border) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+html[data-theme="dark"] .top-bar,
+html[data-theme="dark"] .app-header,
+html[data-theme="dark"] .header {
+  background: var(--page) !important;
+}
+
+/* Elementos de formulario */
+html[data-theme="dark"] input:not([type="checkbox"]):not([type="radio"]),
+html[data-theme="dark"] select,
+html[data-theme="dark"] textarea {
+  background-color: #241F3A !important;
+  color: var(--ink) !important;
+  border-color: var(--border) !important;
+}
+
+/* Hovers */
+html[data-theme="dark"] .cfg-row:hover,
+html[data-theme="dark"] .achievement-row:hover,
+html[data-theme="dark"] .dropdown-item:hover,
+html[data-theme="dark"] .nav-item:hover {
+  background: var(--purple-tint) !important;
+}
+
+/* Botones secundarios (que usualmente son blancos) */
+html[data-theme="dark"] .ghost-btn,
+html[data-theme="dark"] #sess-cancel,
+html[data-theme="dark"] .btn-outline-secondary {
+  background-color: var(--card-bg) !important;
+  color: var(--ink) !important;
+  border-color: var(--border) !important;
+}
+
+/* Sombras y SVG de acento */
+html[data-theme="dark"] .toggle-circle {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5) !important;
+}
